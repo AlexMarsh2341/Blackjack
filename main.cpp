@@ -1,0 +1,171 @@
+#include "deck.h"
+#include "hand.h"
+#include <iostream>
+
+int main() {
+    // input validation and asking if you want to play the game
+    string want;
+    cout << "Hello, would you like to play blackjack? Enter y for yes and n for no: ";
+    while(want != "y" && want != "n"){
+        cin >> want;
+        if(want == "y") {
+            cout << "Great! Let's get started." << endl;
+        }
+        else if(want == "n") {
+            cout << "Ok. Bye.";
+            return 0;
+        }
+        else {
+            cout << "Invalid input. Enter y for yes and n for no: ";
+        }
+    }
+
+    // input validation getting the amount of decks that the cards will be selected from
+    // having more decks helps prevent card counting and increases randomness
+    // casinos traditionally use 6 or 8 decks for blackjack
+    string decks;
+    int decky = 0;
+    cout << "First, how many decks do you want the cards to be selected from? Enter an integer between 1 and 10: ";
+    while(!(decky >= 1 && decky <= 10)) {
+        cin >> decks;
+        int temp = 1;
+        // input validation to find an integer looks really gross
+        for(char i : decks) {
+            if(!((i == '0') || (i == '1') || (i == '2') || (i == '3') || (i == '4') || (i == '5') || (i == '6') || (i == '7') || (i == '8') || (i == '9'))) {
+                temp = 0;
+            }
+        }
+        if(temp == 1) {
+            decky = stoi(decks);
+        }
+        if(decky >= 1 && decky <= 10) {
+            cout << "Alright. Let's actually get started!\n" << endl;
+        }
+        else {
+            cout << "Invalid input. Enter an integer between 1 and 10: ";
+            cin.clear();
+        }
+    }
+
+    // initializing deck, game, and trackers for while loops
+    // also shuffling deck for randomness
+    deck gameDeck = deck(decky);
+    hand play = hand(gameDeck);
+    play.shuffle();
+    string again;
+    int playing = 0;
+    int bust = 0;
+    int end = 0;
+    string hit;
+
+    // while loop for the continuous game that will repeat as long as the user wants to play
+    while (playing == 0) {
+        play.addPlayerCard();
+        play.addPlayerCard();
+        play.addDealerCard();
+        play.addDealerCard();
+
+        // printing out player's starting hand
+        cout << "Your Hand: " << endl;
+        cout << play.getPlayerHand()[0].toString() << endl;
+        cout << play.getPlayerHand()[1].toString() << endl;
+        cout << "Your score is " << play.getPlayerScore() << "\n" << endl;
+
+        // printing out dealer's starting hand with second card hidden, as is customary in blackjack
+        cout << "Dealer's Hand" << endl;
+        cout << play.getDealerHand()[0].toString() << endl;
+        cout << "HIDDEN" << endl;
+        cout << "The dealer's score is at least " << play.getDealerHand()[0].getValue() << "\n" << endl;
+
+        // while loop that validates input and runs as long as player hits and doesn't bust
+        cout << "Would you like to hit or stand? ";
+        while(hit != "s" && bust == 0 && end == 0){
+            cout << "Enter h for hit and s for stand: ";
+            cin >> hit;
+            if(hit == "h") {
+                cout << "You hit!\n" << endl;
+                play.addPlayerCard();
+                cout << "Your Hand: " << endl;
+                for(card i : play.getPlayerHand()) {
+                    cout << i.toString() << endl;
+                }
+                cout << "Your score is " << play.getPlayerScore() << "\n" << endl;
+            }
+            else if(hit == "s") {
+                end = 1;
+                cout << "You stood!\n" << endl;
+            }
+            else {
+                cout << "Invalid input. ";
+            }
+            if(play.getPlayerScore() > 21) {
+                bust = 1;
+                cout << "You busted! You lose!\n" << endl;
+            }
+        }
+
+        // printing out dealer's unhidden hand once player stands or busts
+        cout << "Dealer's Hand: " << endl;
+        cout << play.getDealerHand()[0].toString() << endl;
+        cout << play.getDealerHand()[1].toString() << endl;
+        cout << "The dealer's score is " << play.getDealerScore() << "\n" << endl;
+
+        // adds cards to dealer's hand until they have a score greater than or equal to 17, as is customary in blackjack
+        // only runs if the player didn't bust
+        while(play.getDealerScore() < 17 && bust == 0) {
+            play.addDealerCard();
+            cout << "Dealer's Hand:" << endl;
+            // this for loop prints out the dealer's cards after each new card is added
+            for(card car : play.getDealerHand()) {
+                cout << car.toString() << endl;
+            }
+            cout << "The dealer's score is " << play.getDealerScore() << "\n" << endl;
+        }
+
+        // if the dealer busts, this will tell the player that they won
+        if(play.getDealerScore() > 21) {
+            cout << "The dealer busted. You win!\n" << endl;
+        }
+
+        // if neither player busts, this will print whether the player won, lost, or tied
+        else if(play.getDealerScore() <= 21 && play.getPlayerScore() <= 21) {
+            if(play.getDealerScore() > play.getPlayerScore()) {
+                cout << "The dealer had a higher score than you. You lose!\n" << endl;
+            }
+            else if(play.getDealerScore() < play.getPlayerScore()) {
+                cout << "You had a higher score than the dealer. You win!\n" << endl;
+            }
+            else {
+                cout << "You and the dealer had the same score. It's a push!\n" << endl;
+            }
+        }
+
+        // resets deck in preparation for another game
+        play.reset(decky);
+        cout << "Would you like to play again? Enter y for yes and n for no: ";
+
+        // while loop with input validation asking if user wants to play again.
+        // very similar to first while loop asking if user wants to play
+        while(again != "y" && again != "n"){
+            cin >> again;
+            if(again == "y") {
+                cout << "Great! Let's play again.\n" << endl;
+            }
+            else if(again == "n") {
+                cout << "Thanks for playing!";
+                playing = 1;
+            }
+            else {
+                cout << "Invalid input. Enter y for yes and n for no: ";
+            }
+        }
+        // resetting variables in preparation for another game
+        again = "";
+        bust = 0;
+        end = 0;
+        hit = "";
+    }
+    return 0;
+}
+
+
