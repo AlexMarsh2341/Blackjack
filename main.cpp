@@ -1,5 +1,5 @@
 #include "deck.h"
-#include "hand.h"
+#include "game.h"
 #include <iostream>
 
 int main() {
@@ -75,7 +75,7 @@ int main() {
     // initializing deck, game, and trackers for while loops
     // also shuffling deck for randomness
     deck gameDeck = deck(decky);
-    hand play = hand(gameDeck);
+    game play = game(gameDeck, handy);
     play.shuffle();
     string again;
     int playing = 0;
@@ -85,16 +85,54 @@ int main() {
 
     // while loop for the continuous game that will repeat as long as the user wants to play
     while (playing == 0) {
-        play.addPlayerCard();
-        play.addPlayerCard();
+        play.addPlayer1Card();
+        play.addPlayer1Card();
+        play.addPlayer2Card();
+        play.addPlayer2Card();
+        play.addPlayer3Card();
+        play.addPlayer3Card();
+        play.addPlayer4Card();
+        play.addPlayer4Card();
+        play.addPlayer5Card();
+        play.addPlayer5Card();
         play.addDealerCard();
         play.addDealerCard();
 
+        for(int i = 1; i <= handy; i++){
         // printing out player's starting hand
-        cout << "Your Hand: " << endl;
-        cout << play.getPlayerHand()[0].toString() << endl;
-        cout << play.getPlayerHand()[1].toString() << endl;
-        cout << "Your score is " << play.getPlayerScore() << "\n" << endl;
+            switch(i){
+                case 1:
+                    cout << "Your Hand: " << endl;
+                    cout << play.getPlayer1Hand()[0].toString() << endl;
+                    cout << play.getPlayer1Hand()[1].toString() << endl;
+                    cout << "Your score is " << play.getPlayer1Score() << "\n" << endl;
+                break;
+                case 2:
+                    cout << "Your Hand: " << endl;
+                    cout << play.getPlayer2Hand()[0].toString() << endl;
+                    cout << play.getPlayer2Hand()[1].toString() << endl;
+                    cout << "Your score is " << play.getPlayer2Score() << "\n" << endl;
+                break;
+                case 3:
+                    cout << "Your Hand: " << endl;
+                    cout << play.getPlayer3Hand()[0].toString() << endl;
+                    cout << play.getPlayer3Hand()[1].toString() << endl;
+                    cout << "Your score is " << play.getPlayer3Score() << "\n" << endl;
+                break;
+                case 4:
+                    cout << "Your Hand: " << endl;
+                    cout << play.getPlayer4Hand()[0].toString() << endl;
+                    cout << play.getPlayer4Hand()[1].toString() << endl;
+                    cout << "Your score is " << play.getPlayer4Score() << "\n" << endl;
+                break;
+                default:
+                    cout << "Your Hand: " << endl;
+                    cout << play.getPlayer5Hand()[0].toString() << endl;
+                    cout << play.getPlayer5Hand()[1].toString() << endl;
+                    cout << "Your score is " << play.getPlayer5Score() << "\n" << endl;
+                break;
+            }
+        }
 
         // printing out dealer's starting hand with second card hidden, as is customary in blackjack
         cout << "Dealer's Hand" << endl;

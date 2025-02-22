@@ -10,7 +10,7 @@ game::game() {
 
 game::game(deck d, int deck) {
     switch (deck) {
-        default:
+        case 1:
             h1 = hand(d);
         break;
         case 2:
@@ -28,7 +28,7 @@ game::game(deck d, int deck) {
             h3 = hand(d);
             h4 = hand(d);
         break;
-        case 5:
+        default:
             h1 = hand(d);
             h2 = hand(d);
             h3 = hand(d);
