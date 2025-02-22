@@ -39,10 +39,35 @@ int main() {
             decky = stoi(decks);
         }
         if(decky >= 1 && decky <= 10) {
-            cout << "Alright. Let's actually get started!\n" << endl;
+            cout << "Alright. Just one more question." << endl;
         }
         else {
             cout << "Invalid input. Enter an integer between 1 and 10: ";
+            cin.clear();
+        }
+    }
+
+    // input validation asking how many hands the player would like to play
+    string hands;
+    int handy = 0;
+    cout << "How many hands would you like to play concurrently? Enter and integer between 1 and 5: ";
+    while(!(handy >= 1 && handy <= 5)) {
+        cin >> hands;
+        int temp = 1;
+        // input validation to find an integer looks really gross
+        for(char i : hands) {
+            if(!((i == '1') || (i == '2') || (i == '3') || (i == '4') || (i == '5'))) {
+                temp = 0;
+            }
+        }
+        if(temp == 1) {
+            handy = stoi(hands);
+        }
+        if(handy >= 1 && handy <= 5) {
+            cout << "Perfect. Now let's actually play.\n" << endl;
+        }
+        else {
+            cout << "Invalid input. Enter an integer between 1 and 5: ";
             cin.clear();
         }
     }

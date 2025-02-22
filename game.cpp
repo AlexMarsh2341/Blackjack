@@ -118,3 +118,10 @@ void game::shuffle() {
     h5.shuffle();
 }
 
+void game::reset(int size) {
+    h1.reset(size);
+    h2.reset(size);
+    h3.reset(size);
+    h4.reset(size);
+    h5.reset(size);
+}
