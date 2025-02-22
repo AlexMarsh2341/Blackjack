@@ -13,4 +13,5 @@ add_executable(M2OEP-acmarsha main.cpp
         Rank.h
         Suit.h
         game.h
+        game.cpp
 )

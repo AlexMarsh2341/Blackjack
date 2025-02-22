@@ -73,6 +73,12 @@ build CMakeFiles/M2OEP-acmarsha.dir/hand.cpp.o: CXX_COMPILER__M2OEP-acmarsha_uns
   OBJECT_DIR = CMakeFiles/M2OEP-acmarsha.dir
   OBJECT_FILE_DIR = CMakeFiles/M2OEP-acmarsha.dir
 
+build CMakeFiles/M2OEP-acmarsha.dir/game.cpp.o: CXX_COMPILER__M2OEP-acmarsha_unscanned_Debug /Users/alexmarshall/CLionProjects/M2OEP-acmarsha/game.cpp || cmake_object_order_depends_target_M2OEP-acmarsha
+  DEP_FILE = CMakeFiles/M2OEP-acmarsha.dir/game.cpp.o.d
+  FLAGS = -g -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX13.1.sdk -mmacosx-version-min=12.5 -fcolor-diagnostics
+  OBJECT_DIR = CMakeFiles/M2OEP-acmarsha.dir
+  OBJECT_FILE_DIR = CMakeFiles/M2OEP-acmarsha.dir
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target M2OEP-acmarsha
@@ -81,7 +87,7 @@ build CMakeFiles/M2OEP-acmarsha.dir/hand.cpp.o: CXX_COMPILER__M2OEP-acmarsha_uns
 #############################################
 # Link the executable M2OEP-acmarsha
 
-build M2OEP-acmarsha: CXX_EXECUTABLE_LINKER__M2OEP-acmarsha_Debug CMakeFiles/M2OEP-acmarsha.dir/main.cpp.o CMakeFiles/M2OEP-acmarsha.dir/card.cpp.o CMakeFiles/M2OEP-acmarsha.dir/deck.cpp.o CMakeFiles/M2OEP-acmarsha.dir/hand.cpp.o
+build M2OEP-acmarsha: CXX_EXECUTABLE_LINKER__M2OEP-acmarsha_Debug CMakeFiles/M2OEP-acmarsha.dir/main.cpp.o CMakeFiles/M2OEP-acmarsha.dir/card.cpp.o CMakeFiles/M2OEP-acmarsha.dir/deck.cpp.o CMakeFiles/M2OEP-acmarsha.dir/hand.cpp.o CMakeFiles/M2OEP-acmarsha.dir/game.cpp.o
   FLAGS = -g -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX13.1.sdk -mmacosx-version-min=12.5
   OBJECT_DIR = CMakeFiles/M2OEP-acmarsha.dir
   POST_BUILD = :

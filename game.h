@@ -13,12 +13,17 @@ class game {
     hand h3;
     hand h4;
     hand h5;
+    int player1Score = 0;
+    int player2Score = 0;
+    int player3Score = 0;
+    int player4Score = 0;
+    int player5Score = 0;
 public:
     // default constructor
     game();
 
     // specific constructor
-    explicit game(deck d);
+    explicit game(deck d, int deck);
 
     // returns score of player 1's hand
     int getPlayer1Score();
@@ -57,22 +62,22 @@ public:
     void addDealerCard();
 
     // returns player 1's hand
-    vector<int> getPlayer1Hand();
+    vector<card> getPlayer1Hand();
 
     // returns player 2's hand
-    vector<int> getPlayer2Hand();
+    vector<card> getPlayer2Hand();
 
     // returns player 3's hand
-    vector<int> getPlayer3Hand();
+    vector<card> getPlayer3Hand();
 
     // returns player 4's hand
-    vector<int> getPlayer4Hand();
+    vector<card> getPlayer4Hand();
 
     // returns player 5's hand
-    vector<int> getPlayer5Hand();
+    vector<card> getPlayer5Hand();
 
     // returns dealer's hand
-    vector<int> getDealerHand();
+    vector<card> getDealerHand();
 
     // shuffles cards
     void shuffle();
