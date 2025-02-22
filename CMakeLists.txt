@@ -12,4 +12,5 @@ add_executable(M2OEP-acmarsha main.cpp
         hand.h
         Rank.h
         Suit.h
+        game.h
 )

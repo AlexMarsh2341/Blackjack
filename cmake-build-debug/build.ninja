@@ -11,7 +11,7 @@
 # =============================================================================
 
 # =============================================================================
-# Project: M1OEP-acmarsha
+# Project: M2OEP-acmarsha
 # Configurations: Debug
 # =============================================================================
 
@@ -41,53 +41,53 @@ include CMakeFiles/rules.ninja
 
 cmake_ninja_workdir = /Users/alexmarshall/CLionProjects/M2OEP-acmarsha/cmake-build-debug/
 # =============================================================================
-# Object build statements for EXECUTABLE target M1OEP-acmarsha
+# Object build statements for EXECUTABLE target M2OEP-acmarsha
 
 
 #############################################
-# Order-only phony target for M1OEP-acmarsha
+# Order-only phony target for M2OEP-acmarsha
 
-build cmake_object_order_depends_target_M1OEP-acmarsha: phony || .
+build cmake_object_order_depends_target_M2OEP-acmarsha: phony || .
 
-build CMakeFiles/M1OEP-acmarsha.dir/main.cpp.o: CXX_COMPILER__M1OEP-acmarsha_unscanned_Debug /Users/alexmarshall/CLionProjects/M2OEP-acmarsha/main.cpp || cmake_object_order_depends_target_M1OEP-acmarsha
-  DEP_FILE = CMakeFiles/M1OEP-acmarsha.dir/main.cpp.o.d
+build CMakeFiles/M2OEP-acmarsha.dir/main.cpp.o: CXX_COMPILER__M2OEP-acmarsha_unscanned_Debug /Users/alexmarshall/CLionProjects/M2OEP-acmarsha/main.cpp || cmake_object_order_depends_target_M2OEP-acmarsha
+  DEP_FILE = CMakeFiles/M2OEP-acmarsha.dir/main.cpp.o.d
   FLAGS = -g -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX13.1.sdk -mmacosx-version-min=12.5 -fcolor-diagnostics
-  OBJECT_DIR = CMakeFiles/M1OEP-acmarsha.dir
-  OBJECT_FILE_DIR = CMakeFiles/M1OEP-acmarsha.dir
+  OBJECT_DIR = CMakeFiles/M2OEP-acmarsha.dir
+  OBJECT_FILE_DIR = CMakeFiles/M2OEP-acmarsha.dir
 
-build CMakeFiles/M1OEP-acmarsha.dir/card.cpp.o: CXX_COMPILER__M1OEP-acmarsha_unscanned_Debug /Users/alexmarshall/CLionProjects/M2OEP-acmarsha/card.cpp || cmake_object_order_depends_target_M1OEP-acmarsha
-  DEP_FILE = CMakeFiles/M1OEP-acmarsha.dir/card.cpp.o.d
+build CMakeFiles/M2OEP-acmarsha.dir/card.cpp.o: CXX_COMPILER__M2OEP-acmarsha_unscanned_Debug /Users/alexmarshall/CLionProjects/M2OEP-acmarsha/card.cpp || cmake_object_order_depends_target_M2OEP-acmarsha
+  DEP_FILE = CMakeFiles/M2OEP-acmarsha.dir/card.cpp.o.d
   FLAGS = -g -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX13.1.sdk -mmacosx-version-min=12.5 -fcolor-diagnostics
-  OBJECT_DIR = CMakeFiles/M1OEP-acmarsha.dir
-  OBJECT_FILE_DIR = CMakeFiles/M1OEP-acmarsha.dir
+  OBJECT_DIR = CMakeFiles/M2OEP-acmarsha.dir
+  OBJECT_FILE_DIR = CMakeFiles/M2OEP-acmarsha.dir
 
-build CMakeFiles/M1OEP-acmarsha.dir/deck.cpp.o: CXX_COMPILER__M1OEP-acmarsha_unscanned_Debug /Users/alexmarshall/CLionProjects/M2OEP-acmarsha/deck.cpp || cmake_object_order_depends_target_M1OEP-acmarsha
-  DEP_FILE = CMakeFiles/M1OEP-acmarsha.dir/deck.cpp.o.d
+build CMakeFiles/M2OEP-acmarsha.dir/deck.cpp.o: CXX_COMPILER__M2OEP-acmarsha_unscanned_Debug /Users/alexmarshall/CLionProjects/M2OEP-acmarsha/deck.cpp || cmake_object_order_depends_target_M2OEP-acmarsha
+  DEP_FILE = CMakeFiles/M2OEP-acmarsha.dir/deck.cpp.o.d
   FLAGS = -g -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX13.1.sdk -mmacosx-version-min=12.5 -fcolor-diagnostics
-  OBJECT_DIR = CMakeFiles/M1OEP-acmarsha.dir
-  OBJECT_FILE_DIR = CMakeFiles/M1OEP-acmarsha.dir
+  OBJECT_DIR = CMakeFiles/M2OEP-acmarsha.dir
+  OBJECT_FILE_DIR = CMakeFiles/M2OEP-acmarsha.dir
 
-build CMakeFiles/M1OEP-acmarsha.dir/hand.cpp.o: CXX_COMPILER__M1OEP-acmarsha_unscanned_Debug /Users/alexmarshall/CLionProjects/M2OEP-acmarsha/hand.cpp || cmake_object_order_depends_target_M1OEP-acmarsha
-  DEP_FILE = CMakeFiles/M1OEP-acmarsha.dir/hand.cpp.o.d
+build CMakeFiles/M2OEP-acmarsha.dir/hand.cpp.o: CXX_COMPILER__M2OEP-acmarsha_unscanned_Debug /Users/alexmarshall/CLionProjects/M2OEP-acmarsha/hand.cpp || cmake_object_order_depends_target_M2OEP-acmarsha
+  DEP_FILE = CMakeFiles/M2OEP-acmarsha.dir/hand.cpp.o.d
   FLAGS = -g -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX13.1.sdk -mmacosx-version-min=12.5 -fcolor-diagnostics
-  OBJECT_DIR = CMakeFiles/M1OEP-acmarsha.dir
-  OBJECT_FILE_DIR = CMakeFiles/M1OEP-acmarsha.dir
+  OBJECT_DIR = CMakeFiles/M2OEP-acmarsha.dir
+  OBJECT_FILE_DIR = CMakeFiles/M2OEP-acmarsha.dir
 
 
 # =============================================================================
-# Link build statements for EXECUTABLE target M1OEP-acmarsha
+# Link build statements for EXECUTABLE target M2OEP-acmarsha
 
 
 #############################################
-# Link the executable M1OEP-acmarsha
+# Link the executable M2OEP-acmarsha
 
-build M1OEP-acmarsha: CXX_EXECUTABLE_LINKER__M1OEP-acmarsha_Debug CMakeFiles/M1OEP-acmarsha.dir/main.cpp.o CMakeFiles/M1OEP-acmarsha.dir/card.cpp.o CMakeFiles/M1OEP-acmarsha.dir/deck.cpp.o CMakeFiles/M1OEP-acmarsha.dir/hand.cpp.o
+build M2OEP-acmarsha: CXX_EXECUTABLE_LINKER__M2OEP-acmarsha_Debug CMakeFiles/M2OEP-acmarsha.dir/main.cpp.o CMakeFiles/M2OEP-acmarsha.dir/card.cpp.o CMakeFiles/M2OEP-acmarsha.dir/deck.cpp.o CMakeFiles/M2OEP-acmarsha.dir/hand.cpp.o
   FLAGS = -g -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX13.1.sdk -mmacosx-version-min=12.5
-  OBJECT_DIR = CMakeFiles/M1OEP-acmarsha.dir
+  OBJECT_DIR = CMakeFiles/M2OEP-acmarsha.dir
   POST_BUILD = :
   PRE_LINK = :
-  TARGET_FILE = M1OEP-acmarsha
-  TARGET_PDB = M1OEP-acmarsha.dbg
+  TARGET_FILE = M2OEP-acmarsha
+  TARGET_PDB = M2OEP-acmarsha.dbg
 
 
 #############################################
@@ -123,7 +123,7 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 #############################################
 # Folder: /Users/alexmarshall/CLionProjects/M2OEP-acmarsha/cmake-build-debug
 
-build all: phony M1OEP-acmarsha
+build all: phony M2OEP-acmarsha
 
 # =============================================================================
 # Built-in targets
