@@ -99,37 +99,37 @@ int main() {
         play.addDealerCard();
 
         for(int i = 1; i <= handy; i++){
-        // printing out player's starting hand
+            // printing out player's starting hand
             switch(i){
                 case 1:
-                    cout << "Your Hand: " << endl;
-                    cout << play.getPlayer1Hand()[0].toString() << endl;
-                    cout << play.getPlayer1Hand()[1].toString() << endl;
-                    cout << "Your score is " << play.getPlayer1Score() << "\n" << endl;
+                    cout << "Your Hand 1: " << endl;
+                cout << play.getPlayer1Hand()[0].toString() << endl;
+                cout << play.getPlayer1Hand()[1].toString() << endl;
+                cout << "Your score is " << play.getPlayer1Score() << "\n" << endl;
                 break;
                 case 2:
-                    cout << "Your Hand: " << endl;
-                    cout << play.getPlayer2Hand()[0].toString() << endl;
-                    cout << play.getPlayer2Hand()[1].toString() << endl;
-                    cout << "Your score is " << play.getPlayer2Score() << "\n" << endl;
+                    cout << "Your Hand 2: " << endl;
+                cout << play.getPlayer2Hand()[0].toString() << endl;
+                cout << play.getPlayer2Hand()[1].toString() << endl;
+                cout << "Your score is " << play.getPlayer2Score() << "\n" << endl;
                 break;
                 case 3:
-                    cout << "Your Hand: " << endl;
-                    cout << play.getPlayer3Hand()[0].toString() << endl;
-                    cout << play.getPlayer3Hand()[1].toString() << endl;
-                    cout << "Your score is " << play.getPlayer3Score() << "\n" << endl;
+                    cout << "Your Hand 3: " << endl;
+                cout << play.getPlayer3Hand()[0].toString() << endl;
+                cout << play.getPlayer3Hand()[1].toString() << endl;
+                cout << "Your score is " << play.getPlayer3Score() << "\n" << endl;
                 break;
                 case 4:
-                    cout << "Your Hand: " << endl;
-                    cout << play.getPlayer4Hand()[0].toString() << endl;
-                    cout << play.getPlayer4Hand()[1].toString() << endl;
-                    cout << "Your score is " << play.getPlayer4Score() << "\n" << endl;
+                    cout << "Your Hand 4: " << endl;
+                cout << play.getPlayer4Hand()[0].toString() << endl;
+                cout << play.getPlayer4Hand()[1].toString() << endl;
+                cout << "Your score is " << play.getPlayer4Score() << "\n" << endl;
                 break;
                 default:
-                    cout << "Your Hand: " << endl;
-                    cout << play.getPlayer5Hand()[0].toString() << endl;
-                    cout << play.getPlayer5Hand()[1].toString() << endl;
-                    cout << "Your score is " << play.getPlayer5Score() << "\n" << endl;
+                    cout << "Your Hand 5: " << endl;
+                cout << play.getPlayer5Hand()[0].toString() << endl;
+                cout << play.getPlayer5Hand()[1].toString() << endl;
+                cout << "Your score is " << play.getPlayer5Score() << "\n" << endl;
                 break;
             }
         }
@@ -140,31 +140,148 @@ int main() {
         cout << "HIDDEN" << endl;
         cout << "The dealer's score is at least " << play.getDealerHand()[0].getValue() << "\n" << endl;
 
-        // while loop that validates input and runs as long as player hits and doesn't bust
-        cout << "Would you like to hit or stand? ";
-        while(hit != "s" && bust == 0 && end == 0){
-            cout << "Enter h for hit and s for stand: ";
-            cin >> hit;
-            if(hit == "h") {
-                cout << "You hit!\n" << endl;
-                play.addPlayerCard();
-                cout << "Your Hand: " << endl;
-                for(card i : play.getPlayerHand()) {
-                    cout << i.toString() << endl;
+        // for loop that asks the player's decision for each hand
+        for(int i = 1; i <= handy; i++){
+            switch (i) {
+                case 1:
+                    cout << "Would you like to hit or stand on hand 1? ";
+                while(hit != "s" && bust == 0 && end == 0){
+                    cout << "Enter h for hit and s for stand: ";
+                    cin >> hit;
+                    if(hit == "h") {
+                        cout << "You hit!\n" << endl;
+                        play.addPlayer1Card();
+                        cout << "Your Hand: " << endl;
+                        for(card i : play.getPlayer1Hand()) {
+                            cout << i.toString() << endl;
+                        }
+                        cout << "Your score is " << play.getPlayer1Score() << "\n" << endl;
+                    }
+                    else if(hit == "s") {
+                        end = 1;
+                        cout << "You stood!\n" << endl;
+                    }
+                    else {
+                        cout << "Invalid input. ";
+                    }
+                    if(play.getPlayer1Score() > 21) {
+                        bust = 1;
+                        cout << "You busted! You lose!\n" << endl;
+                    }
                 }
-                cout << "Your score is " << play.getPlayerScore() << "\n" << endl;
+                break;
+                case 2:
+                    cout << "Would you like to hit or stand on hand 2? ";
+                while(hit != "s" && bust == 0 && end == 0){
+                    cout << "Enter h for hit and s for stand: ";
+                    cin >> hit;
+                    if(hit == "h") {
+                        cout << "You hit!\n" << endl;
+                        play.addPlayer2Card();
+                        cout << "Your Hand: " << endl;
+                        for(card i : play.getPlayer2Hand()) {
+                            cout << i.toString() << endl;
+                        }
+                        cout << "Your score is " << play.getPlayer2Score() << "\n" << endl;
+                    }
+                    else if(hit == "s") {
+                        end = 1;
+                        cout << "You stood!\n" << endl;
+                    }
+                    else {
+                        cout << "Invalid input. ";
+                    }
+                    if(play.getPlayer2Score() > 21) {
+                        bust = 1;
+                        cout << "You busted! You lose!\n" << endl;
+                    }
+                }
+                break;
+                case 3:
+                    cout << "Would you like to hit or stand on hand 3? ";
+                while(hit != "s" && bust == 0 && end == 0) {
+                    cout << "Enter h for hit and s for stand: ";
+                    cin >> hit;
+                    if(hit == "h") {
+                        cout << "You hit!\n" << endl;
+                        play.addPlayer3Card();
+                        cout << "Your Hand: " << endl;
+                        for(card i : play.getPlayer3Hand()) {
+                            cout << i.toString() << endl;
+                        }
+                        cout << "Your score is " << play.getPlayer3Score() << "\n" << endl;
+                    }
+                    else if(hit == "s") {
+                        end = 1;
+                        cout << "You stood!\n" << endl;
+                    }
+                    else {
+                        cout << "Invalid input. ";
+                    }
+                    if(play.getPlayer3Score() > 21) {
+                        bust = 1;
+                        cout << "You busted! You lose!\n" << endl;
+                    }
+                }
+                break;
+                case 4:
+                    cout << "Would you like to hit or stand on hand 4? ";
+                while(hit != "s" && bust == 0 && end == 0) {
+                    cout << "Enter h for hit and s for stand: ";
+                    cin >> hit;
+                    if(hit == "h") {
+                        cout << "You hit!\n" << endl;
+                        play.addPlayer4Card();
+                        cout << "Your Hand: " << endl;
+                        for(card i : play.getPlayer4Hand()) {
+                            cout << i.toString() << endl;
+                        }
+                        cout << "Your score is " << play.getPlayer4Score() << "\n" << endl;
+                    }
+                    else if(hit == "s") {
+                        end = 1;
+                        cout << "You stood!\n" << endl;
+                    }
+                    else {
+                        cout << "Invalid input. ";
+                    }
+                    if(play.getPlayer4Score() > 21) {
+                        bust = 1;
+                        cout << "You busted! You lose!\n" << endl;
+                    }
+                }
+                break;
+                default:
+                    cout << "Would you like to hit or stand on hand 5? ";
+                while(hit != "s" && bust == 0 && end == 0) {
+                    cout << "Enter h for hit and s for stand: ";
+                    cin >> hit;
+                    if(hit == "h") {
+                        cout << "You hit!\n" << endl;
+                        play.addPlayer5Card();
+                        cout << "Your Hand: " << endl;
+                        for(card i : play.getPlayer5Hand()) {
+                            cout << i.toString() << endl;
+                        }
+                        cout << "Your score is " << play.getPlayer5Score() << "\n" << endl;
+                    }
+                    else if(hit == "s") {
+                        end = 1;
+                        cout << "You stood!\n" << endl;
+                    }
+                    else {
+                        cout << "Invalid input. ";
+                    }
+                    if(play.getPlayer5Score() > 21) {
+                        bust = 1;
+                        cout << "You busted! You lose!\n" << endl;
+                    }
+                }
+                break;
             }
-            else if(hit == "s") {
-                end = 1;
-                cout << "You stood!\n" << endl;
-            }
-            else {
-                cout << "Invalid input. ";
-            }
-            if(play.getPlayerScore() > 21) {
-                bust = 1;
-                cout << "You busted! You lose!\n" << endl;
-            }
+            bust = 0;
+            end = 0;
+            hit = "";
         }
 
         // printing out dealer's unhidden hand once player stands or busts
@@ -187,19 +304,76 @@ int main() {
 
         // if the dealer busts, this will tell the player that they won
         if(play.getDealerScore() > 21) {
-            cout << "The dealer busted. You win!\n" << endl;
+            cout << "The dealer busted. You win every hand that didn't bust!\n" << endl;
         }
 
         // if neither player busts, this will print whether the player won, lost, or tied
-        else if(play.getDealerScore() <= 21 && play.getPlayerScore() <= 21) {
-            if(play.getDealerScore() > play.getPlayerScore()) {
-                cout << "The dealer had a higher score than you. You lose!\n" << endl;
-            }
-            else if(play.getDealerScore() < play.getPlayerScore()) {
-                cout << "You had a higher score than the dealer. You win!\n" << endl;
-            }
-            else {
-                cout << "You and the dealer had the same score. It's a push!\n" << endl;
+        for(int j = 1; j <= handy; j++){
+            switch (j) {
+                case 1:
+                    if(play.getDealerScore() <= 21 && play.getPlayer1Score() <= 21) {
+                        if(play.getDealerScore() > play.getPlayer1Score()) {
+                            cout << "The dealer had a higher score than you. You lose hand 1!\n" << endl;
+                        }
+                        else if(play.getDealerScore() < play.getPlayer1Score()) {
+                            cout << "You had a higher score than the dealer. You win hand 1!\n" << endl;
+                        }
+                        else {
+                            cout << "You and the dealer had the same score. Hand 1 is a push!\n" << endl;
+                        }
+                    }
+                break;
+                case 2:
+                    if(play.getDealerScore() <= 21 && play.getPlayer2Score() <= 21) {
+                        if(play.getDealerScore() > play.getPlayer2Score()) {
+                            cout << "The dealer had a higher score than you. You lose hand 2!\n" << endl;
+                        }
+                        else if(play.getDealerScore() < play.getPlayer2Score()) {
+                            cout << "You had a higher score than the dealer. You win hand 2!\n" << endl;
+                        }
+                        else {
+                            cout << "You and the dealer had the same score. Hand 2 is a push!\n" << endl;
+                        }
+                    }
+                break;
+                case 3:
+                    if(play.getDealerScore() <= 21 && play.getPlayer3Score() <= 21) {
+                        if(play.getDealerScore() > play.getPlayer3Score()) {
+                            cout << "The dealer had a higher score than you. You lose hand 3!\n" << endl;
+                        }
+                        else if(play.getDealerScore() < play.getPlayer3Score()) {
+                            cout << "You had a higher score than the dealer. You win hand 3!\n" << endl;
+                        }
+                        else {
+                            cout << "You and the dealer had the same score. Hand 3 is a push!\n" << endl;
+                        }
+                    }
+                break;
+                case 4:
+                    if(play.getDealerScore() <= 21 && play.getPlayer4Score() <= 21) {
+                        if(play.getDealerScore() > play.getPlayer4Score()) {
+                            cout << "The dealer had a higher score than you. You lose hand 4!\n" << endl;
+                        }
+                        else if(play.getDealerScore() < play.getPlayer4Score()) {
+                            cout << "You had a higher score than the dealer. You win hand 4!\n" << endl;
+                        }
+                        else {
+                            cout << "You and the dealer had the same score. Hand 4 is a push!\n" << endl;
+                        }
+                    }
+                break;
+                default:
+                    if(play.getDealerScore() <= 21 && play.getPlayer5Score() <= 21) {
+                        if(play.getDealerScore() > play.getPlayer5Score()) {
+                            cout << "The dealer had a higher score than you. You lose hand 5!\n" << endl;
+                        }
+                        else if(play.getDealerScore() < play.getPlayer5Score()) {
+                            cout << "You had a higher score than the dealer. You win hand 5!\n" << endl;
+                        }
+                        else {
+                            cout << "You and the dealer had the same score. Hand 5 is a push!\n" << endl;
+                        }
+                    }
             }
         }
 

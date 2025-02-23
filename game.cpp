@@ -47,7 +47,7 @@ int game::getPlayer2Score() {
 }
 
 int game::getPlayer3Score() {
-    return h3.getDealerScore();
+    return h3.getPlayerScore();
 }
 
 int game::getPlayer4Score() {
