@@ -103,33 +103,33 @@ int main() {
             switch(i){
                 case 1:
                     cout << "Your Hand 1: " << endl;
-                cout << play.getPlayer1Hand()[0].toString() << endl;
-                cout << play.getPlayer1Hand()[1].toString() << endl;
-                cout << "Your score is " << play.getPlayer1Score() << "\n" << endl;
+                    cout << play.getPlayer1Hand()[0].toString() << endl;
+                    cout << play.getPlayer1Hand()[1].toString() << endl;
+                    cout << "Your score is " << play.getPlayer1Score() << "\n" << endl;
                 break;
                 case 2:
                     cout << "Your Hand 2: " << endl;
-                cout << play.getPlayer2Hand()[0].toString() << endl;
-                cout << play.getPlayer2Hand()[1].toString() << endl;
-                cout << "Your score is " << play.getPlayer2Score() << "\n" << endl;
+                    cout << play.getPlayer2Hand()[0].toString() << endl;
+                    cout << play.getPlayer2Hand()[1].toString() << endl;
+                    cout << "Your score is " << play.getPlayer2Score() << "\n" << endl;
                 break;
                 case 3:
                     cout << "Your Hand 3: " << endl;
-                cout << play.getPlayer3Hand()[0].toString() << endl;
-                cout << play.getPlayer3Hand()[1].toString() << endl;
-                cout << "Your score is " << play.getPlayer3Score() << "\n" << endl;
+                    cout << play.getPlayer3Hand()[0].toString() << endl;
+                    cout << play.getPlayer3Hand()[1].toString() << endl;
+                    cout << "Your score is " << play.getPlayer3Score() << "\n" << endl;
                 break;
                 case 4:
                     cout << "Your Hand 4: " << endl;
-                cout << play.getPlayer4Hand()[0].toString() << endl;
-                cout << play.getPlayer4Hand()[1].toString() << endl;
-                cout << "Your score is " << play.getPlayer4Score() << "\n" << endl;
+                    cout << play.getPlayer4Hand()[0].toString() << endl;
+                    cout << play.getPlayer4Hand()[1].toString() << endl;
+                    cout << "Your score is " << play.getPlayer4Score() << "\n" << endl;
                 break;
                 default:
                     cout << "Your Hand 5: " << endl;
-                cout << play.getPlayer5Hand()[0].toString() << endl;
-                cout << play.getPlayer5Hand()[1].toString() << endl;
-                cout << "Your score is " << play.getPlayer5Score() << "\n" << endl;
+                    cout << play.getPlayer5Hand()[0].toString() << endl;
+                    cout << play.getPlayer5Hand()[1].toString() << endl;
+                    cout << "Your score is " << play.getPlayer5Score() << "\n" << endl;
                 break;
             }
         }
@@ -404,5 +404,3 @@ int main() {
     }
     return 0;
 }
-
-
