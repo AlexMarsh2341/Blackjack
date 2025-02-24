@@ -98,6 +98,7 @@ int main() {
         play.addDealerCard();
         play.addDealerCard();
 
+        // dependent on selected number of hands
         for(int i = 1; i <= handy; i++){
             // printing out player's starting hand
             switch(i){
@@ -307,7 +308,7 @@ int main() {
             cout << "The dealer busted. You win every hand that didn't bust!\n" << endl;
         }
 
-        // if neither player busts, this will print whether the player won, lost, or tied
+        // if neither player busts, this will print whether the player won, lost, or tied each hand
         for(int j = 1; j <= handy; j++){
             switch (j) {
                 case 1:

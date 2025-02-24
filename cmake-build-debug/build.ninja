@@ -95,6 +95,61 @@ build M2OEP-acmarsha: CXX_EXECUTABLE_LINKER__M2OEP-acmarsha_Debug CMakeFiles/M2O
   TARGET_FILE = M2OEP-acmarsha
   TARGET_PDB = M2OEP-acmarsha.dbg
 
+# =============================================================================
+# Object build statements for EXECUTABLE target test
+
+
+#############################################
+# Order-only phony target for test
+
+build cmake_object_order_depends_target_test: phony || .
+
+build CMakeFiles/test.dir/testing.cpp.o: CXX_COMPILER__test_unscanned_Debug /Users/alexmarshall/CLionProjects/M2OEP-acmarsha/testing.cpp || cmake_object_order_depends_target_test
+  DEP_FILE = CMakeFiles/test.dir/testing.cpp.o.d
+  FLAGS = -g -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX13.1.sdk -mmacosx-version-min=12.5 -fcolor-diagnostics
+  OBJECT_DIR = CMakeFiles/test.dir
+  OBJECT_FILE_DIR = CMakeFiles/test.dir
+
+build CMakeFiles/test.dir/card.cpp.o: CXX_COMPILER__test_unscanned_Debug /Users/alexmarshall/CLionProjects/M2OEP-acmarsha/card.cpp || cmake_object_order_depends_target_test
+  DEP_FILE = CMakeFiles/test.dir/card.cpp.o.d
+  FLAGS = -g -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX13.1.sdk -mmacosx-version-min=12.5 -fcolor-diagnostics
+  OBJECT_DIR = CMakeFiles/test.dir
+  OBJECT_FILE_DIR = CMakeFiles/test.dir
+
+build CMakeFiles/test.dir/deck.cpp.o: CXX_COMPILER__test_unscanned_Debug /Users/alexmarshall/CLionProjects/M2OEP-acmarsha/deck.cpp || cmake_object_order_depends_target_test
+  DEP_FILE = CMakeFiles/test.dir/deck.cpp.o.d
+  FLAGS = -g -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX13.1.sdk -mmacosx-version-min=12.5 -fcolor-diagnostics
+  OBJECT_DIR = CMakeFiles/test.dir
+  OBJECT_FILE_DIR = CMakeFiles/test.dir
+
+build CMakeFiles/test.dir/hand.cpp.o: CXX_COMPILER__test_unscanned_Debug /Users/alexmarshall/CLionProjects/M2OEP-acmarsha/hand.cpp || cmake_object_order_depends_target_test
+  DEP_FILE = CMakeFiles/test.dir/hand.cpp.o.d
+  FLAGS = -g -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX13.1.sdk -mmacosx-version-min=12.5 -fcolor-diagnostics
+  OBJECT_DIR = CMakeFiles/test.dir
+  OBJECT_FILE_DIR = CMakeFiles/test.dir
+
+build CMakeFiles/test.dir/game.cpp.o: CXX_COMPILER__test_unscanned_Debug /Users/alexmarshall/CLionProjects/M2OEP-acmarsha/game.cpp || cmake_object_order_depends_target_test
+  DEP_FILE = CMakeFiles/test.dir/game.cpp.o.d
+  FLAGS = -g -std=gnu++17 -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX13.1.sdk -mmacosx-version-min=12.5 -fcolor-diagnostics
+  OBJECT_DIR = CMakeFiles/test.dir
+  OBJECT_FILE_DIR = CMakeFiles/test.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target test
+
+
+#############################################
+# Link the executable test
+
+build test: CXX_EXECUTABLE_LINKER__test_Debug CMakeFiles/test.dir/testing.cpp.o CMakeFiles/test.dir/card.cpp.o CMakeFiles/test.dir/deck.cpp.o CMakeFiles/test.dir/hand.cpp.o CMakeFiles/test.dir/game.cpp.o
+  FLAGS = -g -arch arm64 -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX13.1.sdk -mmacosx-version-min=12.5
+  OBJECT_DIR = CMakeFiles/test.dir
+  POST_BUILD = :
+  PRE_LINK = :
+  TARGET_FILE = test
+  TARGET_PDB = test.dbg
+
 
 #############################################
 # Utility command for edit_cache
@@ -129,7 +184,7 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 #############################################
 # Folder: /Users/alexmarshall/CLionProjects/M2OEP-acmarsha/cmake-build-debug
 
-build all: phony M2OEP-acmarsha
+build all: phony M2OEP-acmarsha test
 
 # =============================================================================
 # Built-in targets

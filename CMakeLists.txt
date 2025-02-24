@@ -15,3 +15,16 @@ add_executable(M2OEP-acmarsha main.cpp
         game.h
         game.cpp
 )
+
+add_executable(test testing.cpp
+        card.h
+        card.cpp
+        deck.h
+        deck.cpp
+        hand.h
+        hand.cpp
+        Rank.h
+        Suit.h
+        game.h
+        game.cpp
+)
