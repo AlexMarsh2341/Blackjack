@@ -24,7 +24,8 @@ a web server and have the cards be represented with a real design.
 
 Proposed Grade: I believe my main program has earned me 40 points as it is quite interactive,
 has all inputs properly validated, and it is sufficiently complex for an open-ended project.
-
+I believe that my testing program has earned me 20 points because it goes through all of the functions
+in my class multiple times with different results.
 I believe that my has-a relationships should earn me 20 points because they are designed well with
 no errors that I could find and used in a way that makes sense.
 I believe that I should not lose any points for style and documentation because my code is
